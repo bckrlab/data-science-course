@@ -46,64 +46,56 @@
     },
     {
       "number": "06",
-      "title": "Linear Regression",
-      "revealed": false,
+      "title": "Linear Models",
+      "revealed": true,
       "subtopics": [
         { "title": "Regression Basics", "emoji": "📈", "role": "main", "file": "chapters/exercise_06/linear-regression-basics.ipynb" },
-        { "title": "OLS & Projections", "emoji": "📐", "role": "extra", "file": "chapters/exercise_06/ols-projection-geometry.ipynb" }
+        { "title": "Linear vs Logistic", "emoji": "🔀", "role": "extra", "file": "chapters/exercise_06/linear-vs-logistic-classification.ipynb" },
+        { "title": "Ridge & Lasso", "emoji": "🪢", "role": "extra", "file": "chapters/exercise_06/regularization-ridge-lasso.ipynb" }
       ]
     },
     {
       "number": "07",
-      "title": "Regularization & Classification",
+      "title": "MLPs & CNNs",
       "revealed": false,
       "subtopics": [
-        { "title": "Ridge & Lasso", "emoji": "🪢", "role": "main", "file": "chapters/exercise_07/regularization-ridge-lasso.ipynb" },
-        { "title": "Linear vs Logistic", "emoji": "🔀", "role": "extra", "file": "chapters/exercise_07/linear-vs-logistic-classification.ipynb" }
+        { "title": "MLPs from First Principles", "emoji": "🧠", "role": "main", "file": "chapters/exercise_07/mlp-foundations.ipynb" },
+        { "title": "Hands-on PyTorch", "emoji": "🔥", "role": "extra", "file": "chapters/exercise_07/mlp-implementation-and-cnn.ipynb" }
       ]
     },
     {
       "number": "08",
-      "title": "MLPs & CNNs",
+      "title": "Decision Trees",
       "revealed": false,
       "subtopics": [
-        { "title": "MLPs from First Principles", "emoji": "🧠", "role": "main", "file": "chapters/exercise_08/mlp-foundations.ipynb" },
-        { "title": "Hands-on PyTorch", "emoji": "🔥", "role": "extra", "file": "chapters/exercise_08/mlp-implementation-and-cnn.ipynb" }
+        { "title": "Decision Trees", "emoji": "🌳", "role": "main", "file": "chapters/exercise_08/decision-tree-classifier-fitting.ipynb" },
+        { "title": "Manual Tree", "emoji": "✍️", "role": "extra", "file": "chapters/exercise_08/manual-decision-tree.ipynb" },
+        { "title": "Random Forests", "emoji": "🌲", "role": "extra", "file": "chapters/exercise_08/random-forests.ipynb" }
       ]
     },
     {
       "number": "09",
-      "title": "Decision Trees",
+      "title": "Continuous Time Markov Chains",
       "revealed": false,
       "subtopics": [
-        { "title": "Decision Trees", "emoji": "🌳", "role": "main", "file": "chapters/exercise_09/decision-tree-classifier-fitting.ipynb" },
-        { "title": "Manual Tree", "emoji": "✍️", "role": "extra", "file": "chapters/exercise_09/manual-decision-tree.ipynb" },
-        { "title": "Random Forests", "emoji": "🌲", "role": "extra", "file": "chapters/exercise_09/random-forests.ipynb" }
+        { "title": "CTMC", "emoji": "🔗", "role": "main", "file": "chapters/exercise_09/continuous-time-markov-chains.ipynb" }
       ]
     },
     {
       "number": "10",
-      "title": "Continuous Time Markov Chains",
+      "title": "Experiment Design",
       "revealed": false,
       "subtopics": [
-        { "title": "CTMC", "emoji": "🔗", "role": "main", "file": "chapters/exercise_10/continuous-time-markov-chains.ipynb" }
+        { "title": "Experiment Design", "emoji": "🎲", "role": "main", "file": "chapters/exercise_10/full-factorial-and-lhs-design.ipynb" },
+        { "title": "TPLHD", "emoji": "🧩", "role": "extra", "file": "chapters/exercise_10/tplhd-optimized-lhs.ipynb" }
       ]
     },
     {
       "number": "11",
-      "title": "Experiment Design",
-      "revealed": false,
-      "subtopics": [
-        { "title": "Experiment Design", "emoji": "🎲", "role": "main", "file": "chapters/exercise_11/full-factorial-and-lhs-design.ipynb" },
-        { "title": "TPLHD", "emoji": "🧩", "role": "extra", "file": "chapters/exercise_11/tplhd-optimized-lhs.ipynb" }
-      ]
-    },
-    {
-      "number": "12",
       "title": "Bayesian Inference",
       "revealed": false,
       "subtopics": [
-        { "title": "Approximate Bayesian Inference", "emoji": "🔮", "role": "main", "file": "chapters/exercise_12/approximate-bayesian-inference.ipynb" }
+        { "title": "Approximate Bayesian Inference", "emoji": "🔮", "role": "main", "file": "chapters/exercise_11/approximate-bayesian-inference.ipynb" }
       ]
     }
   ]

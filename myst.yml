@@ -41,6 +41,11 @@ project:
       children:
         - file: chapters/exercise_05/pca-dimensionality-reduction.ipynb
         - file: chapters/exercise_05/kmeans-clustering.ipynb
+    - title: Exercise 06
+      children:
+        - file: chapters/exercise_06/linear-regression-basics.ipynb
+        - file: chapters/exercise_06/linear-vs-logistic-classification.ipynb
+        - file: chapters/exercise_06/regularization-ridge-lasso.ipynb
 site:
   options:
     favicon: favicon.ico
