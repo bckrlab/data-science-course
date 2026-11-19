@@ -49,6 +49,7 @@ project:
     - title: Exercise 07
       children:
         - file: chapters/exercise_07/mlp-foundations.ipynb
+        - file: chapters/exercise_07/backprop-gradient-descent.ipynb
 site:
   options:
     favicon: favicon.ico

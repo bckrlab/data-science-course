@@ -59,7 +59,8 @@
       "title": "MLPs",
       "revealed": true,
       "subtopics": [
-        { "title": "MLPs from First Principles", "emoji": "🧠", "role": "main", "file": "chapters/exercise_07/mlp-foundations.ipynb" }
+        { "title": "MLPs from First Principles", "emoji": "🧠", "role": "main", "file": "chapters/exercise_07/mlp-foundations.ipynb" },
+        { "title": "Backprop & Gradient Descent", "emoji": "⛰️", "role": "extra", "file": "chapters/exercise_07/backprop-gradient-descent.ipynb" }
       ]
     },
     {
