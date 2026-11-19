@@ -57,7 +57,7 @@
     {
       "number": "07",
       "title": "MLPs",
-      "revealed": false,
+      "revealed": true,
       "subtopics": [
         { "title": "MLPs from First Principles", "emoji": "🧠", "role": "main", "file": "chapters/exercise_07/mlp-foundations.ipynb" }
       ]
