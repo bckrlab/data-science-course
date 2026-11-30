@@ -50,6 +50,9 @@ project:
       children:
         - file: chapters/exercise_07/mlp-foundations.ipynb
         - file: chapters/exercise_07/backprop-gradient-descent.ipynb
+    - title: Exercise 08
+      children:
+        - file: chapters/exercise_08/mlp-implementation-and-cnn.ipynb
 site:
   options:
     favicon: favicon.ico
