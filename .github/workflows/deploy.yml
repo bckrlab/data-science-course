@@ -6,6 +6,10 @@ on:
   push:
     # Runs on pushes targeting the default branch
     branches: [main]
+  # Allows starting a fresh deployment from the Actions tab. Use this instead of re-running a
+  # failed run: a rerun keeps the first attempt's "github-pages" artifact and deploy-pages then
+  # fails with "Multiple artifacts named github-pages".
+  workflow_dispatch:
 env:
   # `BASE_URL` determines, relative to the root of the domain, the URL that your site is served from.
   # E.g., if your site lives at `https://mydomain.org/myproject`, set `BASE_URL=/myproject`.
