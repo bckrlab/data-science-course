@@ -53,6 +53,9 @@ project:
     - title: Exercise 08
       children:
         - file: chapters/exercise_08/mlp-implementation-and-cnn.ipynb
+    - title: Exercise 09
+      children:
+        - file: chapters/exercise_09/decision-trees.ipynb
 site:
   options:
     favicon: favicon.ico

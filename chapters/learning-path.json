@@ -74,11 +74,9 @@
     {
       "number": "09",
       "title": "Decision Trees",
-      "revealed": false,
+      "revealed": true,
       "subtopics": [
-        { "title": "Decision Trees", "emoji": "🌳", "role": "main", "file": "chapters/exercise_09/decision-tree-classifier-fitting.ipynb" },
-        { "title": "Manual Tree", "emoji": "✍️", "role": "extra", "file": "chapters/exercise_09/manual-decision-tree.ipynb" },
-        { "title": "Random Forests", "emoji": "🌲", "role": "extra", "file": "chapters/exercise_09/random-forests.ipynb" }
+        { "title": "Decision Trees", "emoji": "🌳", "role": "main", "file": "chapters/exercise_09/decision-trees.ipynb" }
       ]
     },
     {
