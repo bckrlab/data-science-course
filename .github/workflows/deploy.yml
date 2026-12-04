@@ -6,9 +6,10 @@ on:
   push:
     # Runs on pushes targeting the default branch
     branches: [main]
-  # Allows starting a fresh deployment from the Actions tab. Use this instead of re-running a
-  # failed run: a rerun keeps the first attempt's "github-pages" artifact and deploy-pages then
-  # fails with "Multiple artifacts named github-pages".
+  # Allows starting a fresh deployment from the Actions tab.
+  # If only the deploy job failed, use "Re-run failed jobs" instead: it deploys the existing
+  # "github-pages" artifact. "Re-run all jobs" uploads a second artifact of the same name, and
+  # deploy-pages then fails with "Multiple artifacts named github-pages".
   workflow_dispatch:
 env:
   # `BASE_URL` determines, relative to the root of the domain, the URL that your site is served from.
@@ -26,11 +27,10 @@ permissions:
 concurrency:
   group: 'pages'
   cancel-in-progress: false
+# Build and deploy are separate jobs: deploying in the same job right after the upload sometimes
+# failed with "No artifacts named github-pages were found" (the artifact was not visible yet).
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -62,6 +62,13 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: './_build/html'
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
